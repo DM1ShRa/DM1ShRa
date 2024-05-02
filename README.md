@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Darash Mishra</h1>
 <h3 align="center">A passionate learner🌟</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=dm1shra" alt="dm1shra" /></a> </p>
+
 
 - 🔭 I’m currently working on **Full Stack Social Media Web App.**
 

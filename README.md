@@ -3,7 +3,7 @@
 
 
 
-- 🔭 I’m currently working on **Full Stack Social Media Web App.**
+- 🔭 I’m currently working on **Social Media Web App.**
 
 - 🌱 I’m currently learning **AWS**
 

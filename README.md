@@ -21,9 +21,9 @@
 ▀▀▀▀▀▀▀▀▀▀▀▀▀-     ▀▀▀▀▀▀▀▀▀▀       '╧╧╧╧╧╧╧╧╧`     ╚ ╧╧╧- ▀  ╚═╝     ╚═╝╚══════╝╚══════╝   ╚═╝        ╚═╝    ╚═════╝  ╚═════╝
 ```
 
-- 🔭 I’m currently working on **Social Media Web App.**
+- 🔭 I’m currently working on **Myself.**
 
-- 🌱 I’m currently learning **AWS**
+- 🌱 I’m currently learning **Deep Learning**
 
 - 💬 Ask me about **MERN, Data Science, ML**
 
